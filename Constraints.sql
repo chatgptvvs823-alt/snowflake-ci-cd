@@ -44,6 +44,7 @@ CREATE OR REPLACE TABLE customers_fk (
     signup_date DATE,
     CONSTRAINT pk_customers_fk PRIMARY KEY (customer_id)
 );
+---changes to file
 
 INSERT INTO customers_fk VALUES (1, 'alice@mail.com', '2025-01-01');
 
